@@ -1,0 +1,410 @@
+{
+  "deps/numpy-2.2.6-cp312-cp312-win_amd64.whl": {
+    "url": "https://pypi.org/pypi/numpy/2.2.6/json",
+    "sha256": "c1f9540be57940698ed329904db803cf7a402f3fc200bfe599334c9bd84a40b2"
+  },
+  "deps/onnxruntime-1.23.2-cp312-cp312-win_amd64.whl": {
+    "url": "https://pypi.org/pypi/onnxruntime/1.23.2/json",
+    "sha256": "25de5214923ce941a3523739d34a520aac30f21e631de53bba9174dc9c004435"
+  },
+  "deps/opencv_python_headless-4.12.0.88-cp37-abi3-win_amd64.whl": {
+    "url": "https://pypi.org/pypi/opencv_python_headless/4.12.0.88/json",
+    "sha256": "86b413bdd6c6bf497832e346cd5371995de148e579b9774f8eba686dee3f5528"
+  },
+  "deps/packaging-26.4-py3-none-any.whl": {
+    "url": "https://pypi.org/pypi/packaging/26.4/json",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+  },
+  "deps/rapidocr_onnxruntime-1.4.4-py3-none-any.whl": {
+    "url": "https://pypi.org/pypi/rapidocr_onnxruntime/1.4.4/json",
+    "sha256": "971d7d5f223a7a808662229df1ef69893809d8457d834e6373d3854bc1782cbf"
+  },
+  "deps/webview.zip": {
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4402.50/microsoft.web.webview2.1.0.4402.50.nupkg",
+    "sha256": "ce932a5fc2e49a050839434eec3d31f8ff0b7cb8e2ffcc79cb541b256f4b1f2b"
+  },
+  "deps/python.zip": {
+    "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+    "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3"
+  },
+  "deps/riotgames.pem": {
+    "url": "https://static.developer.riotgames.com/docs/lol/riotgames.pem",
+    "sha256": "da884275737f024b33c93ae5d28bdb002768a3cb73752ab40254a32218193521"
+  },
+  "ref/champion.json": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/champion.json",
+    "sha256": "c054ced85b0a1aa7e099622fbe04f8f92220ed49dfe8b6520a5af26c70222355"
+  },
+  "ref/item.json": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "sha256": "aa5ee972edc2e097fd6457ebfdffaba5bb82d407fc9339f53362b3386dec5f7a"
+  },
+  "ref/runesReforged.json": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/runesReforged.json",
+    "sha256": "e84ad6192a456fd6561e9cb99f89f8dbca887c06f400ff278c57d331fa42fda5"
+  },
+  "ref/summoner.json": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/summoner.json",
+    "sha256": "fcc7cdece13df0846b62bc47af8485f0c83cb2881e6f443606dd4ce20694e4b1"
+  },
+  "ref/atlas/champion0.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/champion0.png",
+    "sha256": "a878620e5e95f10060d2aae2e28f2e70e109c1a77cbac3eb7af207ab23ed7e44"
+  },
+  "ref/atlas/champion1.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/champion1.png",
+    "sha256": "2ebf8e73fb497a9f418e1e517112969967109d0463e82b35396f01c267f7af0c"
+  },
+  "ref/atlas/champion2.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/champion2.png",
+    "sha256": "8cbfaefde2b6c1f4e54fcd54cd0174525e60e2f914b112a23a6f7e5a3cf3cc06"
+  },
+  "ref/atlas/champion3.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/champion3.png",
+    "sha256": "d4b5a64205c541693dd8d14ef1cf12fa410ea4c71267f9eefd8ec797a62a6435"
+  },
+  "ref/atlas/champion4.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/champion4.png",
+    "sha256": "1bff6d703f2de921fb554a04e6ae7dc67e262b1996013c2732d71b2cbf72f9ac"
+  },
+  "ref/atlas/champion5.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/champion5.png",
+    "sha256": "8f8c5b90feaa583b3c75f338c12dd900790332607392e456bf92b4649c20ff20"
+  },
+  "ref/atlas/item0.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item0.png",
+    "sha256": "d31446a910caeda18c71ff9701fe0bce78f5c960b8196f7917e930568dd6bd18"
+  },
+  "ref/atlas/item1.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item1.png",
+    "sha256": "f374cf0f62c34f575c24bb571893090f590bcb246bf70503e0103b40a74887a6"
+  },
+  "ref/atlas/item2.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item2.png",
+    "sha256": "b8f4d8e566aacae69a20ffbfa2a3e5e30ad6a1cb1ca1d14306625aaa20f28ad5"
+  },
+  "ref/atlas/item3.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item3.png",
+    "sha256": "042bd51bd12896d713ce214076411a0744874b9b0230b09215302c1b8fcbce96"
+  },
+  "ref/atlas/item4.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item4.png",
+    "sha256": "08b0e7aa66419c66e829f175227e46db9ab361c27090bb861a07f450ae8f6337"
+  },
+  "ref/atlas/item5.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item5.png",
+    "sha256": "460d2330fee4eef50be9655d0e4ac79de81ed8b1bf40cddea0479238ee8fc98e"
+  },
+  "ref/atlas/item6.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item6.png",
+    "sha256": "ed880bd2ed3d283da674f4cb7e7e59321a4643718b335274f948508da8b981a5"
+  },
+  "ref/atlas/item7.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item7.png",
+    "sha256": "b5bb7426721997e36bb7172f15349d94ebf31df9edcd12c55bb1943abef6c78e"
+  },
+  "ref/atlas/item8.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/item8.png",
+    "sha256": "2872af909f31e949311763ec729cb271b4dcd9ce21181ee4ad1ad8e6e1a2f12d"
+  },
+  "ref/atlas/rune8000.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/7201_Precision.png",
+    "sha256": "3ee3abe2826ba9f0f1b9fb7d8358818443880ccb3ebea965348837aa5c898e57"
+  },
+  "ref/atlas/rune8005.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/PressTheAttack/PressTheAttack.png",
+    "sha256": "f9322ca20bfa3aa60d0d1b33ace65905127e81a81ed90cd2e96366c7237dacaf"
+  },
+  "ref/atlas/rune8008.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/LethalTempo/LethalTempoTemp.png",
+    "sha256": "e698b64c52b039fa65393eb91effccf316577415fe0f6a4f8befae05fb12fc90"
+  },
+  "ref/atlas/rune8009.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/PresenceOfMind/PresenceOfMind.png",
+    "sha256": "7fddaa3fb9f5261613779957a08b3dc1f957ebddc28d47c85c1d4a38be150b98"
+  },
+  "ref/atlas/rune8010.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/Conqueror/Conqueror.png",
+    "sha256": "2b6c32a35a7df8cf9f0fe1f7c5d931ddb37307c1bafd66bac7e8979ad6fa0b86"
+  },
+  "ref/atlas/rune8014.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/CoupDeGrace/CoupDeGrace.png",
+    "sha256": "941db8d8b5e93b81c6f5ec8da2e23baee933cb6a61ecbe5847b1fa26ed05f436"
+  },
+  "ref/atlas/rune8017.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/CutDown/CutDown.png",
+    "sha256": "8539600426b04cb518cdfadaf4db207f37223e27b943d916a08789851539dd8b"
+  },
+  "ref/atlas/rune8021.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/FleetFootwork/FleetFootwork.png",
+    "sha256": "bf5d0434dc61ed443b42d46d6152d5fd60b4abec3179fdb1e42309b9096cea07"
+  },
+  "ref/atlas/rune8100.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/7200_Domination.png",
+    "sha256": "5982e902c9049bd357e18fa4914290906468a554645735aa2c10b8f36c87868c"
+  },
+  "ref/atlas/rune8105.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/RelentlessHunter/RelentlessHunter.png",
+    "sha256": "22dc1799cc07e5c62b221614963eb0aa6bd80f4521026279e6514e181d3899b9"
+  },
+  "ref/atlas/rune8106.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/UltimateHunter/UltimateHunter.png",
+    "sha256": "208f95819b2aa65d1f2a8aa38498b13d495464f1ed622e7ce39c3709d7ac63be"
+  },
+  "ref/atlas/rune8112.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/Electrocute/Electrocute.png",
+    "sha256": "6e900ec70646a691dd71806938cfcef5d55c2a59fe1acca68475ca35c73636d3"
+  },
+  "ref/atlas/rune8126.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/CheapShot/CheapShot.png",
+    "sha256": "f39d286e4256d3c13259600a044f1ee242b4febb05675e786a5145fa14c38974"
+  },
+  "ref/atlas/rune8128.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/DarkHarvest/DarkHarvest.png",
+    "sha256": "bf3a0943bf6af128ce579463862cebca81e97d948b5b92afb9d1427a2fabc1fa"
+  },
+  "ref/atlas/rune8135.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/TreasureHunter/TreasureHunter.png",
+    "sha256": "8def01263d23ea7f7601eaa0bfa0f56a83247c9dd94d1b57b3805299b076a482"
+  },
+  "ref/atlas/rune8137.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/SixthSense/SixthSense.png",
+    "sha256": "26ed90469d05e8b69ba91568e6d9242db3777f94f2bde5ad160811f09217ac1d"
+  },
+  "ref/atlas/rune8139.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/TasteOfBlood/GreenTerror_TasteOfBlood.png",
+    "sha256": "0a8ee6585ba4c5ef6200d77189e98bd123c195de49f615a6d10ae5436b545b8e"
+  },
+  "ref/atlas/rune8140.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/GrislyMementos/GrislyMementos.png",
+    "sha256": "86b3e368755f32dbec2f0208d1c6325d88085e1f5f50c4342cba89461d64ed20"
+  },
+  "ref/atlas/rune8141.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/DeepWard/DeepWard.png",
+    "sha256": "8de75a8b5ce0417ddba0ef1fd4143cf6bff912199811b3eeced1f70f03fe06f4"
+  },
+  "ref/atlas/rune8143.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/SuddenImpact/SuddenImpact.png",
+    "sha256": "2fc29e67ce07d5bbf17824714c01b0cc8cf058d597cb79bfa03c4c08ce039afe"
+  },
+  "ref/atlas/rune8200.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/7202_Sorcery.png",
+    "sha256": "ab4f310160bd7e435ead08fa44025d857ce4a884cc9533664f056ab5e148103e"
+  },
+  "ref/atlas/rune8210.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/Transcendence/Transcendence.png",
+    "sha256": "ffbb3543992f1be83edde9b2a560c069fdeaa64cc7ac4c8f5e136d70ad540293"
+  },
+  "ref/atlas/rune8214.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/SummonAery/SummonAery.png",
+    "sha256": "89fd9b48da8848cea8524976af25e46d7c76fed6323b1a43f486368ba9fda2a9"
+  },
+  "ref/atlas/rune8224.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/NullifyingOrb/Axiom_Arcanist.png",
+    "sha256": "356b584530c9046da23fc0b6e212522b61182d5561b868c5732ef88e90f4cf7c"
+  },
+  "ref/atlas/rune8226.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/ManaflowBand/ManaflowBand.png",
+    "sha256": "de2144f32ec12ef688405eabffb7d9b59ac6b0b8e14e46bb57cdd1d6b6af638d"
+  },
+  "ref/atlas/rune8229.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/ArcaneComet/ArcaneComet.png",
+    "sha256": "24443adb6051ff8c548a7fd530bdedf1e7e64d6e8f2f7f0d1356f1b3d3235097"
+  },
+  "ref/atlas/rune8230.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/PhaseRush/StormraidersSurgeRuneIcon2.png",
+    "sha256": "42af8143c90fd7d5568a762829a6e406b33ec84e8a9de681124cf8d4b1acf68b"
+  },
+  "ref/atlas/rune8232.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/Waterwalking/Waterwalking.png",
+    "sha256": "c3d4d56136a22fc51b42c906f90fe3cffd44468fd12013d26dfc72124426b6a8"
+  },
+  "ref/atlas/rune8233.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/AbsoluteFocus/AbsoluteFocus.png",
+    "sha256": "9a5d5939216069427bcc33dcfe3879be8563c9a2ae6c40b248717520dd06f324"
+  },
+  "ref/atlas/rune8234.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/Celerity/CelerityTemp.png",
+    "sha256": "3f2315b7b004b95aab34c34412ea38ffd3bd251c0c18bb3d3687fa38566989e9"
+  },
+  "ref/atlas/rune8236.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/GatheringStorm/GatheringStorm.png",
+    "sha256": "71c085cb595b6d1f0dc86852cfcbc0d0f75df8f4ea497d502044fb1346a0b939"
+  },
+  "ref/atlas/rune8237.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/Scorch/Scorch.png",
+    "sha256": "dde12ae30ce293999142d8ee205f3611d2726741f7b05563257e0030eea37dc4"
+  },
+  "ref/atlas/rune8242.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/Unflinching/Unflinching.png",
+    "sha256": "40bf08364e770a28376cab28ee35be062d767ddab85e51af0b5ee656f592940a"
+  },
+  "ref/atlas/rune8275.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/NimbusCloak/6361.png",
+    "sha256": "5cd5b64e4e75a865bedf6260eb9a64be84cde34b570c0cb075f4241a2a565727"
+  },
+  "ref/atlas/rune8299.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/LastStand/LastStand.png",
+    "sha256": "c80a20a544645f99aa95c488a939221ce658e3d9486632b1f5aceb10d7ef4711"
+  },
+  "ref/atlas/rune8300.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/7203_Whimsy.png",
+    "sha256": "0fe0ea987bdad4aa595bded9d04716c5b77c00b0002177975158253146aed733"
+  },
+  "ref/atlas/rune8304.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/MagicalFootwear/MagicalFootwear.png",
+    "sha256": "b80bf9bab38d6cb2a8d04fa7d409f402b3ea6a2313394e0f846f8dc464b1a218"
+  },
+  "ref/atlas/rune8306.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/HextechFlashtraption/HextechFlashtraption.png",
+    "sha256": "67ffb6f6ea4ab64526c7ba4e5410a52e4b662a47ccff566d4a1b78b69abba51f"
+  },
+  "ref/atlas/rune8313.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/PerfectTiming/AlchemistCabinet.png",
+    "sha256": "6314fb6a869a78622e9082267ca3f7731a2d13c020748f89bebca9ec1d19a7ac"
+  },
+  "ref/atlas/rune8316.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/JackOfAllTrades/JackofAllTrades2.png",
+    "sha256": "0c23f4ed12284097be7e40272dee1fb82d59eead8defc21ba16578fb1d6dbafb"
+  },
+  "ref/atlas/rune8321.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/CashBack/CashBack2.png",
+    "sha256": "f2451db21e9a1b8acfb7c7f58eeb17edb7286be451f26766e5fdbdfc898ad1d9"
+  },
+  "ref/atlas/rune8345.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png",
+    "sha256": "4f4c70536a85455ac082b4d9b89643c670c0a083c52f8c68072b20332992ab19"
+  },
+  "ref/atlas/rune8347.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png",
+    "sha256": "c95f312f1c4d1293b9d60db0ac8d1a31895d9a9c8add7fd9a9de6c7825eee0ef"
+  },
+  "ref/atlas/rune8351.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/GlacialAugment/GlacialAugment.png",
+    "sha256": "5e82f4855c198ccdfa58ebc56d0aaec0d654423d8289521632580cf24597a98e"
+  },
+  "ref/atlas/rune8352.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/TimeWarpTonic/TimeWarpTonic.png",
+    "sha256": "e2266a1337c494d7270005b248be116ae61e5ee018234cce51485dfa9e205386"
+  },
+  "ref/atlas/rune8360.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/UnsealedSpellbook/UnsealedSpellbook.png",
+    "sha256": "db2edc2719a68639c40955593975fc8fcc36ada206d9348ccb9db0b566a6f226"
+  },
+  "ref/atlas/rune8369.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Inspiration/FirstStrike/FirstStrike.png",
+    "sha256": "1f901df7b83c4ad0c3456d605d83e5ecaa0072a0640bf9ea2749323169f9580d"
+  },
+  "ref/atlas/rune8400.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/7204_Resolve.png",
+    "sha256": "7251816d3438504452594b6a38f54440bc92092312dc9c036ad2b0c7ee73d375"
+  },
+  "ref/atlas/rune8401.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/MirrorShell/MirrorShell.png",
+    "sha256": "1100a37f9f068262949181539af8ec552a4b16cfa6548118636e55fd7fbbbd2a"
+  },
+  "ref/atlas/rune8410.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/ApproachVelocity/ApproachVelocity.png",
+    "sha256": "838bcdb70b0543e072001df66639af3da0d9194eee1678a88ddf18be411f489c"
+  },
+  "ref/atlas/rune8429.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/Conditioning/Conditioning.png",
+    "sha256": "0fd7b4847b03f627c50300b71d951406af0421b5991ddf2cbdf3d322ed8ad7d6"
+  },
+  "ref/atlas/rune8437.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/GraspOfTheUndying/GraspOfTheUndying.png",
+    "sha256": "d419555c07c18276a319e9fe580e10290db3c9bcd112148d579ddc039cdc6315"
+  },
+  "ref/atlas/rune8439.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png",
+    "sha256": "c48202b105b8bd083d382290f763a4654ab7e10a95cd815491f24a301cf8864c"
+  },
+  "ref/atlas/rune8444.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/SecondWind/SecondWind.png",
+    "sha256": "5395ee0d28a2a5a40895db8904447e16558e49c2c687a2d87fb3aaf8ebb09590"
+  },
+  "ref/atlas/rune8446.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/Demolish/Demolish.png",
+    "sha256": "90602a87ef14442b3bddae24872709634e2e1f109bc82844b31a892682cf95fd"
+  },
+  "ref/atlas/rune8451.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/Overgrowth/Overgrowth.png",
+    "sha256": "9d31e45e21bd99d6fdb62ea6b13581f27641a1bfe761f9bfea7d5582529585dd"
+  },
+  "ref/atlas/rune8453.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/Revitalize/Revitalize.png",
+    "sha256": "eeb104e95034ae3ba2e8d0b9f89bbe80e2a7a40bfbb6650bcdc9b3f9f083f2f6"
+  },
+  "ref/atlas/rune8463.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/FontOfLife/FontOfLife.png",
+    "sha256": "66715a5cf3dc00c60ca81bec6defe5b201beefa2b9d2394f8bae46a1c5b59f80"
+  },
+  "ref/atlas/rune8465.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/Guardian/Guardian.png",
+    "sha256": "19316a3ff79b6aa67a5c9eb4a00dab2656be0ebe4fa7ba7010e2b00f6b439561"
+  },
+  "ref/atlas/rune8473.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Resolve/BonePlating/BonePlating.png",
+    "sha256": "90e9d37bf2d67d78f8ebe1d295f37d365b053480d4cabff69c024ba18649093e"
+  },
+  "ref/atlas/rune8992.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Sorcery/DeathfireTouch/DEATHFIRE_TOUCH_KEYSTONE.png",
+    "sha256": "7b59da6fd79c622546bca0e341433f1a0b5b5c63adb899299be5c0f21afde729"
+  },
+  "ref/atlas/rune9101.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/AbsorbLife/AbsorbLife.png",
+    "sha256": "2e172ffa8bfb07551dfd61ab076087623d11b0d47791f4babd783dc586e257a7"
+  },
+  "ref/atlas/rune9103.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/LegendBloodline/LegendBloodline.png",
+    "sha256": "cb34a410310c5e71b2cac2d41f4b1e0bf3e3e363e0d4be1ef0d9f91d971fb099"
+  },
+  "ref/atlas/rune9104.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/LegendAlacrity/LegendAlacrity.png",
+    "sha256": "a987e2c2ef3d38c306b9c7d59bb94c1bc7ef2a3408b9c0bfcec5cc156e26ab62"
+  },
+  "ref/atlas/rune9105.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/LegendHaste/LegendHaste.png",
+    "sha256": "ef9f01c039daed279015d67a02f2954c99d5077a7aadad5cbfa66d95d5b91088"
+  },
+  "ref/atlas/rune9111.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Precision/Triumph.png",
+    "sha256": "75d54c361b70cebcc62b1a5447d729fa12879e449d52b5bf2fe83be291cbbfa2"
+  },
+  "ref/atlas/rune9923.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/Styles/Domination/HailOfBlades/HailOfBlades.png",
+    "sha256": "279c2ad940f3b5a33cd6f08b1718cdfe73e2c3ea3117f3361fd02df6f26fdd13"
+  },
+  "ref/atlas/spell0.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/sprite/spell0.png",
+    "sha256": "62e601aaa571d3786419cdefda9418f8c0866a97e4e70e9472883adacc900995"
+  },
+  "src/web/shards/5008.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsAdaptiveForceIcon.png",
+    "sha256": "08e3079f1c8cbae3b57b9a692a32078711bc96f93991a2847b8da04d03fa80bc"
+  },
+  "src/web/shards/5005.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsAttackSpeedIcon.png",
+    "sha256": "83f2463bda6a33f53039c6384a26ea14eb9db9c93c84ac0af298ed7b41934c97"
+  },
+  "src/web/shards/5007.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsCDRScalingIcon.png",
+    "sha256": "4a758393d1672041993edcd8c4a33eb3f1dce1609598b3ac4fdda99301b80538"
+  },
+  "src/web/shards/5010.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsMovementSpeedIcon.png",
+    "sha256": "f80e8066c7f25a7905458ccaa8f1237209fd1bbd3bfd13847fc32ef03e315bbf"
+  },
+  "src/web/shards/5001.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsHealthScalingIcon.png",
+    "sha256": "77bc6f44d75f8d70566bc753bc4f23b391c64ffdec3ca082f45c4c75ff162c8f"
+  },
+  "src/web/shards/5011.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsHealthPlusIcon.png",
+    "sha256": "3b7c1ff871f096d275f6d7e1faeba16496e96ab7fe8e642a477f47d4ef8ab4dd"
+  },
+  "src/web/shards/5013.png": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/img/perk-images/StatMods/StatModsTenacityIcon.png",
+    "sha256": "8039c4bd7c1287ea123773f24e21bf763784da466338f4cda22562e5d26e2b75"
+  }
+}
